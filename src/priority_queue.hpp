@@ -42,7 +42,7 @@ private:
 	Node *meld(Node *a, Node *b) {
 		if (a == nullptr) return b;
 		if (b == nullptr) return a;
-		if (cmp(b->value, a->value)) {
+		if (cmp(a->value, b->value)) {
 			Node *t = a;
 			a = b;
 			b = t;
